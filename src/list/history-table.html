@@ -1,0 +1,45 @@
+<div class="history-container">
+    <h2>Historial de las últimas 10 peticiones</h2>
+
+    <div class="history-content">
+        
+        @if (loading) {
+            <div class="message">Cargando historial...</div>
+        }
+        
+        @if (error) {
+            <div class="message error">Error al conectar con el servicio de listado.</div>
+        }
+
+        @if (historyList.length > 0 && !loading && !error) {
+            
+            <table class="dna-table">
+                <thead>
+                    <tr>
+                        <th>Fecha de Ejecución</th>
+                        <th>Secuencia de ADN</th>
+                        <th>Resultado</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @for (record of historyList; track record.date) {
+                        <tr [ngClass]="record.result === 'Mutación' ? 'row-mutation' : 'row-normal'">
+                            <td>{{ record.date }}</td>
+                            <td>{{ record.sequence.substring(0, 30) }}...</td> 
+                            <td [ngClass]="record.result === 'Mutación' ? 'result-mutation' : 'result-normal'">
+                                {{ record.result }}
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+
+        } @else if (historyList.length === 0 && !loading && !error) {
+            
+            <div class="message">
+                La lista de historial está vacía. Envía una secuencia para comenzar.
+            </div>
+
+        }
+    </div>
+</div>

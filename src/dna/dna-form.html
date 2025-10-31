@@ -1,0 +1,20 @@
+<div class="form-container">
+    <h2>Pega la secuencia de ADN (una fila por línea):</h2>
+
+    <form (ngSubmit)="onSubmit()">
+        
+        <textarea 
+            id="dna-input" 
+            [(ngModel)]="dnaInput" 
+            name="dnaInput"
+            rows="6"
+            placeholder="Ejemplo:&#10;ATGCGA&#10;CAGTGC&#10;TTATGT&#10;AGAAGG&#10;CCCCTA&#10;TCACTG"
+            required>
+        </textarea>
+        
+        <button type="submit" [disabled]="loading">
+            <span *ngIf="loading">Analizando...</span>
+            <span *ngIf="!loading">Analizar</span>
+        </button>
+    </form>
+</div>

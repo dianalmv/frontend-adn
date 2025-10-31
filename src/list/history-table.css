@@ -1,0 +1,41 @@
+/* src/app/history-table/history-table.component.css */
+
+.history-container h2 {
+    color: #4A4A8A; /* Color del título */
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+}
+
+/* Estilo para el contenedor del mensaje o la tabla (lo que esté activo) */
+.history-content {
+    /* Asegura que el contenido o el mensaje llenen el espacio */
+    min-height: 250px; 
+    padding: 15px;
+    border-radius: 10px;
+    
+    /* Color de fondo solicitado y borde */
+    background-color: #E0DEFF; 
+    display: flex;
+    align-items: center; /* Centrar verticalmente */
+    justify-content: center; /* Centrar horizontalmente */
+}
+
+/* Estilo para el mensaje de lista vacía */
+.message {
+    font-style: italic;
+    color: #666;
+    text-align: center;
+}
+
+/* Estilos para la tabla (cuando haya datos) */
+.dna-table {
+    width: 100%;
+    border-collapse: collapse; /* Eliminar espacios entre celdas */
+    background-color: #f7f7ff; /* Un blanco muy suave */
+}
+
+.dna-table th, .dna-table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #C0C0E0;
+}

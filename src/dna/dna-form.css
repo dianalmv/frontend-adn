@@ -1,0 +1,64 @@
+/* src/app/dna-form/dna-form.component.css */
+
+.form-container {
+    /* Asegura que el formulario y sus elementos llenen el espacio disponible */
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #4A4A8A; /* Color de texto similar a los títulos */
+}
+
+textarea {
+    /* Estilos del Rectángulo de Entrada de ADN */
+    width: 100%;
+    max-width: 100%; /* Ajusta el ancho al 100% del contenedor */
+    min-height: 150px; /* Altura mínima para mostrar las filas de ADN */
+    
+    /* Color de Fondo Solicitado y Bordes Redondeados */
+    background-color: #E0DEFF; /* Color de fondo sutilmente morado/lavanda */
+    border: 1px solid #C0C0E0; /* Borde sutil */
+    border-radius: 12px; /* Bordes redondeados */
+    
+    /* Espaciado y Fuente */
+    padding: 15px;
+    font-family: monospace; /* Fuente de ancho fijo para mejor alineación del ADN */
+    font-size: 14px;
+    resize: vertical; /* Permite redimensionar verticalmente, no horizontalmente */
+    
+    /* Eliminar el borde de enfoque por defecto y aplicar uno personalizado */
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+textarea:focus {
+    border-color: #6A6AD6; /* Color más oscuro al enfocar */
+    box-shadow: 0 0 0 3px rgba(106, 106, 214, 0.2); /* Sombra de enfoque */
+}
+
+/* Estilo para el botón (Opcional, pero recomendado para modernizar) */
+button[type="submit"] {
+    background-color: #4A4A8A;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-size: 1em;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background-color 0.3s ease;
+}
+
+button[type="submit"]:hover:not([disabled]) {
+    background-color: #6A6AD6;
+}
+
+button[disabled] {
+    background-color: #ccc;
+    cursor: not-allowed;
+}

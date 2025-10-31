@@ -1,1 +1,23 @@
-/* You can add global styles to this file, and also import other style files */
+/* src/styles.css */
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Fuente moderna */
+    background: linear-gradient(to bottom, #FFFFFF 0%, #B3B3E9 100%); /* Degradado */
+    min-height: 100vh; /* Asegura que el degradado cubra toda la altura */
+    color: #333;
+    overflow-x: hidden; /* Evita scroll horizontal */
+}
+
+/* Puedes añadir algunos estilos básicos para las tarjetas o contenedores */
+.card-container {
+    background-color: #ffffff; /* Fondo blanco para las tarjetas */
+    border-radius: 15px; /* Bordes redondeados */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Sombra suave */
+    padding: 25px;
+    margin: 20px;
+}
+
+h1, h2, h3 {
+    color: #4A4A8A; /* Color de título oscuro, similar al morado */
+}

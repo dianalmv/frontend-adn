@@ -1,0 +1,50 @@
+/* src/app/stats/stats.component.css */
+
+.stats-container {
+    padding: 0 10px; /* Espaciado interno mínimo */
+    /* Asegura que el componente ocupe todo el espacio asignado por el panel */
+    width: 100%; 
+}
+
+/* Título Principal de la Sección de Estadísticas */
+h2 {
+    color: #4A4A8A; /* Color morado oscuro */
+    font-size: 1.5em; /* Tamaño de fuente para el título */
+    margin-top: 0; /* Elimina el margen superior para alineación */
+    margin-bottom: 20px;
+    font-weight: 700; /* Negrita para el título "Resumen de mutaciones" */
+}
+
+/* Estilo para la lista de datos */
+.data-grid {
+    display: flex;
+    flex-direction: column; /* Apila los datos verticalmente (Mutaciones, Sin Mutación, Ratio) */
+    gap: 10px; /* Espacio entre cada línea de estadística */
+    font-size: 1em;
+}
+
+/* Estilo para cada línea de estadística */
+.stat-item {
+    display: flex;
+    justify-content: space-between; /* Distribuye el texto (Nombre vs Valor) */
+    align-items: center;
+    padding: 5px 0;
+
+}
+
+/* Estilo para el valor (el número/ratio) */
+.stat-value {
+    font-weight: 600; /* Destaca el valor numérico */
+    color: #333;
+}
+
+/* Estilos para mensajes de estado */
+.message {
+    color: #666;
+    font-style: italic;
+    padding: 10px 0;
+}
+
+.message.error {
+    color: #c0392b; /* Rojo para errores */
+}

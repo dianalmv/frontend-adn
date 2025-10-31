@@ -1,0 +1,89 @@
+/* src/app/app.component.css */
+
+.app-header {
+    text-align: center;
+    padding: 30px 20px 10px;
+    margin-bottom: 20px;
+}
+
+.main-dashboard-card {
+    /* Estilos del rectángulo blanco (Tarjeta grande) */
+    background-color: #FFFFFF; /* Fondo blanco garantizado */
+    border-radius: 25px; /* Bordes redondeados y suaves */
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15); /* Sombra más fuerte y profesional */
+    
+    /* Centrado y Dimensiones */
+    max-width: 800px; 
+    margin: 30px auto; 
+    padding: 20px;
+    
+    /* Estructura */
+    display: flex;
+    flex-direction: column; /* Apila las secciones (Stats arriba, contenido abajo) */
+}
+
+/* 1. SECCIÓN DE ESTADÍSTICAS */
+.stats-section {
+    padding: 20px 0;
+    margin-bottom: 20px;
+}
+
+/* 2. LAYOUT DE CONTENIDO (Formulario y Tabla) */
+.content-layout {
+    display: flex; 
+    gap: 30px; /* Espacio entre los paneles */
+    padding: 10px 20px 30px; 
+}
+
+.form-panel {
+    flex: 0 0 350px; /* Tamaño fijo para el formulario (columna más estrecha) */
+    padding-right: 20px;
+}
+
+.history-panel {
+    flex: 1; /* La tabla ocupa el resto del espacio */
+    min-width: 600px;
+}
+
+/* Estilos de Tipografía Global */
+h1, h2 {
+    color: #4A4A8A; 
+}
+
+.app-footer {
+    /* Estilos de pie de página... */
+}
+
+/* src/app/app.component.css */
+
+/* --- LAYOUT DEL CONTENIDO --- */
+
+.content-layout-single-column {
+    display: flex;
+    flex-direction: column; /* Apila los elementos verticalmente */
+    gap: 30px; 
+    padding: 30px;
+    max-width: 1200px; 
+    margin: 0 auto; /* Centra toda la columna de contenido */
+}
+
+/* --- ESTILO DEL FORMULARIO CENTRADO --- */
+
+.form-section-centered {
+    /* Aquí se define el ancho máximo de la tarjeta para que se centre */
+    max-width: 600px; 
+    margin: 0 auto; /* Centra el bloque del formulario dentro de la columna */
+    width: 100%; /* Asegura que tome el ancho disponible hasta 600px */
+}
+
+/* --- ESTILO DEL HISTORIAL --- */
+
+.history-section {
+    /* Asegura que la tabla ocupe el ancho completo de la columna centrado */
+    max-width: 1000px;
+    margin: 0 auto; 
+    width: 100%;
+}
+
+/* Nota: Asegúrate de que las definiciones originales de .card-container 
+   estén en styles.css para que el fondo blanco y la sombra funcionen. */
